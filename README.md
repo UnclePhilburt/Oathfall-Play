@@ -6,4 +6,4 @@ This branch belongs to an unfinished test build of Oathfall for Windows.
 
 The game is too big to be stored in the branch itself, so the ZIP is on the page linked above, with start instructions, the list of changes and the list of known faults.
 
-The normal game download is still on the [latest release page](https://github.com/UnclePhilburt/Oathfall-Play/releases/latest).
+The normal game download is on the [latest release page](https://github.com/UnclePhilburt/Oathfall-Play/releases/latest).
